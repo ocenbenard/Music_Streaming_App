@@ -1,0 +1,7 @@
+streamlit
+boto3
+botocore
+python-dotenv
+passlib[bcrypt]
+pysqlite3-binary
+requests
